@@ -46,4 +46,8 @@ Due to the fact that your data isn't collect by us, your data is essentialy tied
 
 ### 3. Data We Have Access To.
 
-The only data we have access to is limited to payment details that Google provides us and are supposed to be used for legal reasons (e.g. tax).
+The only data we have access to is limited to payment details that Google provides us and are supposed to be used for legal reasons (e.g. tax & analytics).
+
+### 4. Analytics
+
+Through Google's Firebase analytics tool, we will be able to see how our users use our app. This data will only be used to improve our services and will NOT be sold to any third-party. Please note that while officialy, Google is not allowed to process any of this data without our permission due to the new EU GDPR privacy law, theoretically it is still possible.
